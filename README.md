@@ -424,13 +424,13 @@ The portfolio is built using standard frontend technologies and does not require
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Riyaz077/riyaz-project-portfolio.git
+git clone https://github.com/Riyaz077/project-portfolio.git
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd riyaz-project-portfolio
+cd project-portfolio
 ```
 
 ### 3. Open the Website
@@ -454,7 +454,7 @@ Keep the referenced assets and file paths intact when deploying.
 The portfolio is publicly hosted and accessible through:
 
 **Live Website:**  
-https://riyaz-project-portfolio.awet.workers.dev/
+https://project-portfolio.awet.workers.dev/
 
 The HTML references a Cloudflare Workers-hosted public URL and includes Open Graph metadata for social sharing.
 
@@ -485,7 +485,7 @@ VIT Chennai
 
 ### Connect With Me
 
-- **Portfolio:** https://riyaz-project-portfolio.awet.workers.dev/
+- **Portfolio:** https://project-portfolio.awet.workers.dev/
 - **GitHub:** https://github.com/Riyaz077
 - **LinkedIn:** https://www.linkedin.com/in/mohamed-riyaz-s07/
 - **Email:** smohamedriyaz2003@gmail.com
