@@ -5,7 +5,7 @@
   <br>
   A modern, editorial-inspired personal portfolio showcasing projects, technical capabilities, and professional journey.
   <br><br>
-  <a href="https://riyaz-project-portfolio.awet.workers.dev/">Live Portfolio</a> ·
+  <a href="https://project-portfolio.awet.workers.dev/">Live Portfolio</a> ·
   <a href="https://github.com/Riyaz077">GitHub Profile</a> ·
   <a href="https://www.linkedin.com/in/mohamed-riyaz-s07/">LinkedIn</a>
 </p>
